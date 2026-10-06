@@ -69,7 +69,7 @@ export default function HomePage() {
   return (
     <div ref={heroRef} className="flex flex-col gap-24 sm:gap-32 pb-24 overflow-hidden">
       {/* =========================================================================
-          1. HERO SECTION (Data-Driven Positioning in Chhattisgarh)
+          1. HERO SECTION
           Primary Button: #EAF1DD with #0F1D14 text
           Secondary Button: #00000000 with #EAF1DD text & box-shadow: 0 0 0 2px #EAF1DD
          ========================================================================= */}
@@ -77,13 +77,13 @@ export default function HomePage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Hero Column */}
           <div className="lg:col-span-6 flex flex-col items-start text-left">
-            {/* Status note with Chhattisgarh Data-Driven Positioning */}
+            {/* Status note with Data-Driven Positioning */}
             <div className="gsap-hero-item inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[var(--bg-surface-subdued)] border border-[var(--border-subdued)] text-xs font-semibold text-[var(--brand-leaf)] mb-6">
               <span className="w-2.5 h-2.5 rounded-full bg-[var(--brand-sprout)] animate-pulse" />
               <span>
                 {language === "hi"
-                  ? "डेटा-आधारित कृषि बुद्धिमत्ता · छत्तीसगढ़ में स्थापित"
-                  : "Data-Driven Agricultural Intelligence · Rooted in Chhattisgarh"}
+                  ? "डेटा-आधारित कृषि बुद्धिमत्ता · ऑन-डिवाइस एआई"
+                  : "Data-Driven Agricultural Intelligence · Offline Leaf AI"}
               </span>
             </div>
 
@@ -93,15 +93,15 @@ export default function HomePage() {
               className="gsap-hero-item text-4xl sm:text-5xl lg:text-6xl font-display font-bold tracking-tight text-[var(--text-primary)] leading-[1.12]"
             >
               {language === "hi"
-                ? "छत्तीसगढ़ के खेतों से सटीक डेटा, सेकंडों में फसल निदान।"
-                : "Real field data from Chhattisgarh. Instant diagnosis for your crop."}
+                ? "सेकंडों में अपनी फसल का सटीक और त्वरित निदान।"
+                : "Instant diagnosis for your crop in seconds."}
             </h1>
 
             {/* Subtitle in Figtree */}
             <p className="gsap-hero-item mt-5 text-base sm:text-lg text-[var(--text-muted)] text-body-prose leading-relaxed">
               {language === "hi"
-                ? "पत्ती की एक फोटो लें। बिना इंटरनेट के 2.4 सेकंड में सटीक रोग पहचान और जैविक उपचार पाएं। प्रकृती स्थानीय कृषि डेटा एकत्र करती है ताकि किसानों को रासायनिक दवाओं के अंधाधुंध छिड़काव से बचाया जा सके।"
-                : "Prakruty collects and analyses agricultural data from farms across Chhattisgarh. Take a photo of any leaf to detect 40+ pathologies in 2.4 seconds with safe, non-toxic bio-remedies — even with zero cellular signal in the field."}
+                ? "पत्ती की एक फोटो लें। बिना इंटरनेट के 2.4 सेकंड में सटीक रोग पहचान और जैविक उपचार पाएं ताकि फसलों को अंधाधुंध रासायनिक छिड़काव से बचाया जा सके।"
+                : "Take a photo of any leaf to detect 40+ pathologies in 2.4 seconds with safe, non-toxic bio-remedies — even with zero cellular signal in the field."}
             </p>
 
             {/* Action Buttons */}
@@ -168,7 +168,7 @@ export default function HomePage() {
             <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden border border-[var(--border-subdued)] shadow-2xl bg-stone-900">
               <Image
                 src="/hero_photo.jpg"
-                alt="Prakruty agronomist and grower examining crops in Chhattisgarh"
+                alt="Prakruty agronomist and grower examining crop health in the field"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -182,7 +182,7 @@ export default function HomePage() {
                     <div className="flex items-center gap-2">
                       <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
                       <span className="text-xs font-semibold uppercase tracking-wider text-emerald-300">
-                        {language === "hi" ? "छत्तीसगढ़ फील्ड निदान सक्रिय" : "Chhattisgarh Field Engine"}
+                        {language === "hi" ? "ऑन-डिवाइस फील्ड निदान सक्रिय" : "Offline Field Engine"}
                       </span>
                     </div>
                     <span className="text-xs font-mono text-white/80">2.4s offline</span>
@@ -195,7 +195,7 @@ export default function HomePage() {
                       >
                         Tomato Late Blight
                       </h3>
-                      <p className="text-xs text-white/70 italic">Phytophthora infestans · Raipur Trial</p>
+                      <p className="text-xs text-white/70 italic">Phytophthora infestans · Field Diagnostic Trial</p>
                     </div>
                     <span className="px-2.5 py-1 rounded-lg bg-emerald-500/25 border border-emerald-400/40 text-emerald-300 text-xs font-mono font-bold">
                       94.8% Match
